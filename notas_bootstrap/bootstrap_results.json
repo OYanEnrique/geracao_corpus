@@ -1,0 +1,26 @@
+{
+  "n_samples": 53,
+  "n_iterations": 10000,
+  "confidence_level": 95,
+  "prompt_a": {
+    "name": "Prompt A (Baseline)",
+    "mean": 0.6792452830188679,
+    "std_error": 0.0643379401096884,
+    "ci_lower": 0.5471698113207547,
+    "ci_upper": 0.7924528301886793
+  },
+  "prompt_b": {
+    "name": "Prompt B (Otimizado)",
+    "mean": 0.4528301886792453,
+    "std_error": 0.06770803483699755,
+    "ci_lower": 0.32075471698113206,
+    "ci_upper": 0.5849056603773585
+  },
+  "difference": {
+    "observed_diff": 0.2264150943396226,
+    "ci_lower": 0.05660377358490565,
+    "ci_upper": 0.3962264150943396,
+    "p_value_approx": 0.0068,
+    "is_statistically_significant": true
+  }
+}

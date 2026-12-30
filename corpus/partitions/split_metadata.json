@@ -1,0 +1,24 @@
+{
+  "train_documents": [
+    "DISCURSO_1985_SARNEY",
+    "DISCURSO_1990_COLLOR",
+    "DISCURSO_1992_ITAMAR",
+    "DISCURSO_1995_FHC"
+  ],
+  "test_documents": [
+    "DISCURSO_1999_FHC",
+    "DISCURSO_2003_LULA",
+    "DISCURSO_2007_LULA",
+    "DISCURSO_2011_DILMA",
+    "DISCURSO_2015_DILMA",
+    "DISCURSO_2016_TEMER",
+    "DISCURSO_2019_BOLSONARO",
+    "DISCURSO_2023_LULA"
+  ],
+  "train_documents_count": 4,
+  "test_documents_count": 8,
+  "train_ratio_docs": 0.3333333333333333,
+  "test_ratio_docs": 0.6666666666666666,
+  "train_items_count": 27,
+  "test_items_count": 53
+}

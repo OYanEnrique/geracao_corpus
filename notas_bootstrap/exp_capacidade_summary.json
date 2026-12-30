@@ -1,0 +1,92 @@
+[
+  {
+    "generator": "20B",
+    "generator_label": "GPT-OSS 20B",
+    "judge": "20B",
+    "judge_label": "GPT-OSS 20B",
+    "judge_capacity_order": 1,
+    "accuracy": 0.625,
+    "approved": 10,
+    "total": 16
+  },
+  {
+    "generator": "27B",
+    "generator_label": "Qwen 3.8 27B",
+    "judge": "20B",
+    "judge_label": "GPT-OSS 20B",
+    "judge_capacity_order": 1,
+    "accuracy": 0.8125,
+    "approved": 13,
+    "total": 16
+  },
+  {
+    "generator": "120B",
+    "generator_label": "GPT-OSS 120B",
+    "judge": "20B",
+    "judge_label": "GPT-OSS 20B",
+    "judge_capacity_order": 1,
+    "accuracy": 0.5,
+    "approved": 8,
+    "total": 16
+  },
+  {
+    "generator": "20B",
+    "generator_label": "GPT-OSS 20B",
+    "judge": "27B",
+    "judge_label": "Qwen 3.8 27B",
+    "judge_capacity_order": 2,
+    "accuracy": 0.625,
+    "approved": 10,
+    "total": 16
+  },
+  {
+    "generator": "27B",
+    "generator_label": "Qwen 3.8 27B",
+    "judge": "27B",
+    "judge_label": "Qwen 3.8 27B",
+    "judge_capacity_order": 2,
+    "accuracy": 0.6875,
+    "approved": 11,
+    "total": 16
+  },
+  {
+    "generator": "120B",
+    "generator_label": "GPT-OSS 120B",
+    "judge": "27B",
+    "judge_label": "Qwen 3.8 27B",
+    "judge_capacity_order": 2,
+    "accuracy": 0.4375,
+    "approved": 7,
+    "total": 16
+  },
+  {
+    "generator": "20B",
+    "generator_label": "GPT-OSS 20B",
+    "judge": "120B",
+    "judge_label": "GPT-OSS 120B",
+    "judge_capacity_order": 3,
+    "accuracy": 0.6875,
+    "approved": 11,
+    "total": 16
+  },
+  {
+    "generator": "27B",
+    "generator_label": "Qwen 3.8 27B",
+    "judge": "120B",
+    "judge_label": "GPT-OSS 120B",
+    "judge_capacity_order": 3,
+    "accuracy": 0.9375,
+    "approved": 15,
+    "total": 16
+  },
+  {
+    "generator": "120B",
+    "generator_label": "GPT-OSS 120B",
+    "judge": "120B",
+    "judge_label": "GPT-OSS 120B",
+    "judge_capacity_order": 3,
+    "accuracy": 0.625,
+    "approved": 10,
+    "total": 16
+  }
+]

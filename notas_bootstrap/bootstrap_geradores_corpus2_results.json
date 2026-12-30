@@ -1,0 +1,22 @@
+{
+  "corpus": "Corpus 2 (Discursos EUA 1789-2013) - Evidências Reais",
+  "n_samples": 25,
+  "gerador_a": {
+    "approved": 19,
+    "mean": 0.76,
+    "ci_lower": 0.6,
+    "ci_upper": 0.92
+  },
+  "gerador_b": {
+    "approved": 23,
+    "mean": 0.92,
+    "ci_lower": 0.8,
+    "ci_upper": 1.0
+  },
+  "gain_pp": 16.000000000000004,
+  "ci_diff_pp": [
+    0.0,
+    36.0
+  ],
+  "p_value": 0.0586
+}

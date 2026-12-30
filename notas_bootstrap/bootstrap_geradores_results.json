@@ -1,0 +1,28 @@
+{
+  "n_samples": 25,
+  "n_iterations": 10000,
+  "confidence_level": 95,
+  "gerador_a": {
+    "name": "Gerador A (Baseline)",
+    "approved": 14,
+    "mean": 0.56,
+    "std_error": 0.09887219054921359,
+    "ci_lower": 0.36,
+    "ci_upper": 0.76
+  },
+  "gerador_b": {
+    "name": "Gerador B (Estruturado)",
+    "approved": 20,
+    "mean": 0.8,
+    "std_error": 0.08042668572059898,
+    "ci_lower": 0.64,
+    "ci_upper": 0.96
+  },
+  "comparison": {
+    "gain_b_over_a_pp": 24.0,
+    "ci_diff_lower_pp": -3.9999999999999925,
+    "ci_diff_upper_pp": 48.00000000000001,
+    "p_value": 0.0497,
+    "is_statistically_significant": false
+  }
+}

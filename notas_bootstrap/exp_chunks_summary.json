@@ -1,0 +1,83 @@
+[
+  {
+    "chunk_size": 800,
+    "chunk_label": "Pequeno (800)",
+    "model": "20B",
+    "model_label": "GPT-OSS 20B",
+    "accuracy": 0.875,
+    "approved": 7,
+    "total": 8
+  },
+  {
+    "chunk_size": 800,
+    "chunk_label": "Pequeno (800)",
+    "model": "27B",
+    "model_label": "Qwen 3.8 27B",
+    "accuracy": 1.0,
+    "approved": 8,
+    "total": 8
+  },
+  {
+    "chunk_size": 800,
+    "chunk_label": "Pequeno (800)",
+    "model": "120B",
+    "model_label": "GPT-OSS 120B",
+    "accuracy": 0.75,
+    "approved": 6,
+    "total": 8
+  },
+  {
+    "chunk_size": 1600,
+    "chunk_label": "Médio (1600)",
+    "model": "20B",
+    "model_label": "GPT-OSS 20B",
+    "accuracy": 0.75,
+    "approved": 6,
+    "total": 8
+  },
+  {
+    "chunk_size": 1600,
+    "chunk_label": "Médio (1600)",
+    "model": "27B",
+    "model_label": "Qwen 3.8 27B",
+    "accuracy": 0.875,
+    "approved": 7,
+    "total": 8
+  },
+  {
+    "chunk_size": 1600,
+    "chunk_label": "Médio (1600)",
+    "model": "120B",
+    "model_label": "GPT-OSS 120B",
+    "accuracy": 0.625,
+    "approved": 5,
+    "total": 8
+  },
+  {
+    "chunk_size": 2800,
+    "chunk_label": "Grande (2800)",
+    "model": "20B",
+    "model_label": "GPT-OSS 20B",
+    "accuracy": 0.375,
+    "approved": 3,
+    "total": 8
+  },
+  {
+    "chunk_size": 2800,
+    "chunk_label": "Grande (2800)",
+    "model": "27B",
+    "model_label": "Qwen 3.8 27B",
+    "accuracy": 0.5,
+    "approved": 4,
+    "total": 8
+  },
+  {
+    "chunk_size": 2800,
+    "chunk_label": "Grande (2800)",
+    "model": "120B",
+    "model_label": "GPT-OSS 120B",
+    "accuracy": 0.25,
+    "approved": 2,
+    "total": 8
+  }
+]

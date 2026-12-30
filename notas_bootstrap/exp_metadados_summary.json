@@ -1,0 +1,21 @@
+{
+  "sem_metadados": {
+    "approved": 24,
+    "total": 24,
+    "mean": 1.0,
+    "ci_95": [
+      1.0,
+      1.0
+    ]
+  },
+  "com_metadados": {
+    "approved": 22,
+    "total": 24,
+    "mean": 0.9166666666666666,
+    "ci_95": [
+      0.7916666666666666,
+      1.0
+    ]
+  },
+  "gain_pp": -8.33
+}
