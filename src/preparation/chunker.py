@@ -52,9 +52,14 @@ class ContextualSentenceChunker:
                 end_offset = current_sentences[-1]["end"]
                 
                 chunk_id = f"{doc_id}_C{chunk_idx:03d}"
+                prev_chunk_id = f"{doc_id}_C{chunk_idx - 1:03d}" if chunk_idx > 1 else None
                 chunks.append({
                     "chunk_id": chunk_id,
                     "document_id": doc_id,
+                    "chunk_index": chunk_idx,
+                    "prev_chunk_id": prev_chunk_id,
+                    "next_chunk_id": None,  # Preenchido após concluir todos os chunks do documento
+                    "is_sequential_to_prev": chunk_idx > 1,
                     "page": page,
                     "char_start": start_offset,
                     "char_end": end_offset,
@@ -85,5 +90,11 @@ class ContextualSentenceChunker:
                     i += 1
             else:
                 i += 1
+
+        total_chunks = len(chunks)
+        for idx, ch in enumerate(chunks):
+            ch["total_chunks_in_doc"] = total_chunks
+            if idx < total_chunks - 1:
+                ch["next_chunk_id"] = chunks[idx + 1]["chunk_id"]
 
         return chunks
